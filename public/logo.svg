@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 48" fill="none">
+  <!-- Cruz da logo -->
+  <rect x="6" y="4" width="10" height="40" rx="2" fill="#4CAF50"/>
+  <rect x="16" y="14" width="20" height="10" rx="2" fill="#1B3764"/>
+  <rect x="6" y="14" width="10" height="10" rx="2" fill="#4CAF50"/>
+  <!-- Checkmark na parte verde -->
+  <polyline points="8,21 11,25 19,16" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Texto PrimeVet -->
+  <text x="42" y="20" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="800" fill="#1B3764">Prime</text>
+  <text x="93" y="20" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="800" fill="#4CAF50">Vet</text>
+  <!-- Subtexto -->
+  <text x="42" y="34" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="400" fill="#64748B" letter-spacing="1.5">HOSPITAL VETERINÁRIO</text>
+</svg>
